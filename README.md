@@ -104,4 +104,4 @@ Excel (cleaning, formulas, summary tables) | Power BI (data model, DAX, dashboar
 ## Author
 
 **Diksha Deve**
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/diksha-deve-8036b7251/) | [GitHub](https://github.com/diksha172004)
